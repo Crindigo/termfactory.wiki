@@ -1,1 +1,1 @@
-Welcome to the termfactory wiki!
+Welcome to the termfactory man pages!
