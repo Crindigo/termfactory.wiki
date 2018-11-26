@@ -1,6 +1,6 @@
 ### Nutrition
 
-Eating a balanced diet of fruits, vegetables, meats, grains, and dairy will increase the rate at which stamina regenerates, as well as boost the effectiveness of stamina cap boosts from eating. Starting out you'll have a 0% bonus, and the maximum is 900% giving a 10x multiplier.
+Eating a balanced diet of fruits, vegetables, meats, grains, and dairy will increase the rate at which stamina regenerates, as well as improve the effectiveness of stamina cap boosts from eating. Starting out you'll have a 0% bonus, and the maximum is 900% giving a 10x multiplier.
 
 ### Tool Making Skill
 
