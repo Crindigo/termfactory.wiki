@@ -25,3 +25,7 @@ Elements constantly and repeatedly being ravaged and transformed. From late tech
 **Order**
 
 The natural world, untouched by humans. From late earthen magic research tree.
+
+# Research
+
+Amount of research should be reduced, made more linear so it's like advancing through stages. Each one will just unlock all recipes for that next stage. Maybe even remove research entirely and replace it with a quest system based off of the event code I wrote. So we could have a quest require some set of items, base size, etc. and it will "complete research" to unlock things.
