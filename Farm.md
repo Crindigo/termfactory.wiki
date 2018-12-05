@@ -8,11 +8,11 @@ The **fertilize** command will use manure to give crops a temporary speed boost.
 
 ```
 $ plant 10 wheat
-> 10/50 plots used
+> 10/25 plots used
 $ plant 5 hemp
-> 15/50 plots used
+> 15/25 plots used
 $ uproot 2 wheat
-> 13/50 plots used
+> 13/25 plots used
 $ water
 > hydration level 100%
 $ fertilize
