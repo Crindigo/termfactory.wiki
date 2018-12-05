@@ -8,7 +8,7 @@ You, however, got "lucky" in that the gods of heaven & hell picked you to undo t
 
 The fake-ultimate goal is to combine essences of Hellfire, Heavenshine, Chaos, and Order into the Fabric of Reality. 
 
-At this point you realize you hold the power of the gods yourself. You turn on them, they are infantile and petty beings, unfit to rule. You use the fabric of reality to protect your existence as you strive forward to claim all realities for yourself and remake them in your own image. By constructing the Tower of Babylon you can combine higher tier essences Core of Immolation, Core of Ascension, Core of Entropy, Core of Law into the Weave of Imagination. This unlocks physically impossible/crazy tasks like time travel, FTL drives, dyson spheres, and worldships that can shatter dimensional barriers.
+At this point you realize you hold the power of the gods yourself. You turn on them, they are infantile and petty beings, unfit to rule. You use the fabric of reality to protect your existence as you strive forward to claim all realities for yourself and remake them in your own image. By constructing the Tower of Babylon you can combine higher tier essences Core of Immolation, Core of Ascension, Core of Entropy, Core of Law into the Weave of Imagination. Combine with reality for Creation Engine? This unlocks physically impossible/crazy tasks like time travel, FTL drives, dyson spheres, and worldships that can shatter dimensional barriers.
 
 **Hellfire**
 
