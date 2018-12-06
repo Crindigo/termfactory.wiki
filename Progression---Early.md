@@ -2,8 +2,21 @@ The earliest part of the game should involve basic materials and no micro crafti
 
 Initially, gather with your bare hands to get some gravel, dirt, and sand.
 
-Gather with gravel to collect rocks and rough gem shards.
-
 Gather with dirt to collect sticks, plant fiber, and wildberries.
 
-Gather with sand to collect quartz shards, glass bits, and some dust types.
+Use sticks to create sifter, plant fiber to create fiber mesh (breakable). Put mesh in sifter.
+
+Sift with dirt to collect basic seeds and clay.
+
+Sift with gravel to collect rocks and rough gem shards.
+
+Sift with sand to collect quartz shards, glass bits, and some dust types.
+
+---
+
+Rocks + sticks + plant fiber = stone tools. Stone pick can gather rocks and stone directly.
+
+Stone and sticks used to make a brick former. Brick former makes dirt/clay bricks for housing.
+
+Clay bricks used to make furnace. Furnace can turn glass bits into bottles using fuel (sticks for now).
+
