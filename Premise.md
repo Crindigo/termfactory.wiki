@@ -4,7 +4,7 @@ Ragnarok happened, realities have been destroyed and all that's left is a bedroc
 
 Nothing spawns, all life is gone and souls wander aimlessly with nowhere to call home.
 
-You, however, got "lucky" in that the gods of heaven & hell picked you to undo their mess. Apparently this happens every so often, and while they normally take turns fixing things, they got into an argument on who's turn it was and finally just resurrected a mortal to do it.
+You, however, got "lucky" in that the gods of heaven (Atnati) & hell (Carnalis) picked you to undo their mess. Apparently this happens every so often, and while they normally take turns fixing things, they got into an argument on who's turn it was and finally just resurrected a mortal to do it.
 
 The fake-ultimate goal is to combine essences of Hellfire, Heavenshine, Chaos, and Order into the Fabric of Reality. 
 
