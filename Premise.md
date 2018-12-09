@@ -29,3 +29,21 @@ The natural world, untouched by humans. From late earthen magic research tree.
 # Research
 
 Amount of research should be reduced, made more linear so it's like advancing through stages. Each one will just unlock all recipes for that next stage. Maybe even remove research entirely and replace it with a quest system based off of the event code I wrote. So we could have a quest require some set of items, base size, etc. and it will "complete research" to unlock things.
+
+# Changes
+
+Some ideas to change the system to hopefully make it less confusing and more fun.
+
+- Remove support structures, increase base land. Everything will be a device which takes up land. Things that were previously supports can have the logarithmic scale removed since now they're land-limited.
+- Add a combat system. Land can start to increase once you make a soul condenser in era 2 and fight the physical forms of angered spirits, freeing up more area to build.
+
+# Combat, Equipment
+
+- I honestly have more experience here than in other places so maybe this should be deep.
+- Use stamina for player HP and physical skills. Magic skills can draw from Ether.
+- The per-second stamina regen becomes per-turn in combat. Same with power and ether.
+- Turn order determined by increasing a number by actor's speed until it crosses X, then they can act. If multiple cross X at the same time, the higher number wins; if equal, pick randomly.
+- Equip items in right/left hands, head, body, legs, feet; jewelry - necklace, 2 rings, 2 wristband/bracelet
+- Attack types: slash, pierce, blunt, fire, water, ice, electric, earth, wind, holy, dark, divine
+- Status effects: Poison (stamina drain), Mindblank (no player skills), EMP (no power-based vehicle skills), AMP (anti-magical pulse, no ether-based vehicle skills)
+- Vehicle support. `ride vehicle` will enter into a crafted vehicle, reducing item qty by the vehicle's max HP. When combat is over, the vehicle is healed back to max by reducing item qty by the difference (if not enough qty, heals as much as possible). Vehicles replace your character skills with custom vehicle skills. Like a tank could have an anti-personnel gun and a main cannon, both of which require ammo to fire (out of ammo? ram into shit!). Or a worldship could have a creation cannon which draws a ton of ether + power to do millions of damage. Vehicles also have different resistances, armor values.
