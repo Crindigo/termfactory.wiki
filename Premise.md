@@ -36,6 +36,7 @@ Amount of research should be reduced, made more linear so it's like advancing th
 
 Some ideas to change the system to hopefully make it less confusing and more fun.
 
+- Make interactive crafting recipes very fast or instant. Make building devices take longer. So devices are meant for idling, but active crafting of items goes faster - especially early, later items may need to be made in devices and have time requirements.
 - Remove support structures, increase base land. Everything will be a device which takes up land. Things that were previously supports can have the logarithmic scale removed since now they're land-limited.
 - Add a combat system. Land can start to increase once you make a soul condenser in era 2 and fight the physical forms of angered spirits, freeing up more area to build.
 
