@@ -20,9 +20,9 @@ Jotting down random things which can be organized into eras later, or discarded 
 ```
 +------------------+------------------+------------------+------------------+------------------+
 |      wheat       |  [select plant]  |                  |                  |                  |
-| water        67% |                  |                  |                  |                  |
-| fertilize    53% |                  |                  |                  |                  |
-| harvest     100% |                  |                  |                  |                  |
+| [water]      67% |                  |                  |                  |                  |
+| [fertilize]  53% |                  |                  |                  |                  |
+| [harvest]   100% |                  |                  |                  |                  |
 +------------------+------------------+------------------+------------------+------------------+
 |      wheat       |                  |                  |                  |                  |
 | water        67% |                  |                  |                  |                  |
@@ -44,4 +44,8 @@ Jotting down random things which can be organized into eras later, or discarded 
 | fertilize    53% |                  |                  |                  |                  |
 | harvest     100% |                  |                  |                  |                  |
 +------------------+------------------+------------------+------------------+------------------+
+| sprinkler [on ]                     |
+| spreader  [off]   [pick fertilizer] |
+| harvester [on ]                     |
++-------------------------------------+
 ```
