@@ -12,3 +12,26 @@ Jotting down random things which can be organized into eras later, or discarded 
 # Items
 
 - Ethon Crystal: Solid version of ethons, can be used in crafting, as ammo, as energy source.
+
+# Mechanics
+
+- Farming: Noted elsewhere, but w/e. Farm device has 5x5 plots of land. Each occupied plot needs 1 water per hour in order to trigger growth ticks, which is manual until irrigation (sprinkler+pipes) is applied. Farm can be manually or automatically (via spreader) fertilized, different fertilizers can improve growth at different rates. Farm can be manually or automatically harvested (via harvester).
+
+```
++------------------+------------------+------------------+------------------+------------------+
+|       wheat      |                  |                  |                  |                  |
+| watr  fert  hvst |                  |                  |                  |                  |
++------------------+------------------+------------------+------------------+------------------+
+|       wheat      |                  |                  |                  |                  |
+| watr  fert  hvst |                  |                  |                  |                  |
++------------------+------------------+------------------+------------------+------------------+
+|       wheat      |                  |                  |                  |                  |
+| watr  fert  hvst |                  |                  |                  |                  |
++------------------+------------------+------------------+------------------+------------------+
+|       wheat      |                  |                  |                  |                  |
+| watr  fert  hvst |                  |                  |                  |                  |
++------------------+------------------+------------------+------------------+------------------+
+|       wheat      |                  |                  |                  |                  |
+| watr  fert  hvst |                  |                  |                  |                  |
++------------------+------------------+------------------+------------------+------------------+
+```
