@@ -44,8 +44,6 @@ Jotting down random things which can be organized into eras later, or discarded 
 | fertilize    53% |                  |                  |                  |                  |
 | harvest     100% |                  |                  |                  |                  |
 +------------------+------------------+------------------+------------------+------------------+
-| sprinkler [on ]                     |
-| spreader  [off]   [pick fertilizer] |
-| harvester [on ]                     |
-+-------------------------------------+
+| sprinkler   [on] | harvester   [on] | spreader [off]  [pick fertilizer]                      |
++----------------------------------------------------------------------------------------------+
 ```
